@@ -1,0 +1,146 @@
+ion-content {
+  --background: #f4f4f4;
+}
+
+
+/* Centrar calculadora */
+
+.contenedor {
+  min-height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+
+/* Cuerpo de la calculadora */
+
+.calculadora {
+  width: 300px;
+  background: #111111;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Pantalla */
+
+.pantalla {
+  height: 52px;
+  background: #3b3737;
+  color: #ffffff;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+  font-size: 28px;
+  font-weight: 500;
+
+  overflow: hidden;
+}
+
+
+/* AC */
+
+.fila-ac {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+
+/* Sen,cos y tan */
+
+.trigonometria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+
+/* Teclado principal */
+
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+
+/* Botones */
+
+ion-button.boton {
+  margin: 0;
+  width: 100%;
+  height: 48px;
+
+  --background: #d9d9d9;
+  --background-hover: #c8c8c8;
+  --background-activated: #bcbcbc;
+
+  --color: #111111;
+
+  --border-radius: 8px;
+
+  font-size: 17px;
+  font-weight: 600;
+}
+
+
+/* Números */
+
+ion-button.numero {
+  --background: #e0e0e0;
+  --color: #111111;
+}
+
+
+/* Operadores */
+
+ion-button.operador {
+  --background: #cfcfcf;
+  --color: #111111;
+}
+
+
+/* SIN COS TAN */
+
+ion-button.trig {
+  --background: #d6d6d6;
+  --color: #111111;
+}
+
+
+/* Boton AC */
+
+ion-button.limpiar {
+  --background: #bdbdbd;
+  --color: #111111;
+}
+
+
+/* Boton igual */
+
+ion-button.igual {
+  --background: #a9a9a9;
+  --color: #111111;
+
+  grid-row: span 2;
+  height: 104px;
+}
+
+
+/* Boton 0 */
+
+ion-button.cero {
+  grid-column: span 2;
+}

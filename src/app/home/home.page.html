@@ -1,0 +1,113 @@
+<ion-content [fullscreen]="true">
+
+  <div class="contenedor">
+
+    <div class="calculadora">
+
+      <div class="pantalla">
+        {{ pantalla }}
+      </div>
+
+      <!-- Boton AC-->
+      <div class="fila-ac">
+
+       <ion-button
+    class="boton limpiar"
+    (click)="limpiar()">
+    AC
+      </ion-button>
+
+      </div>
+
+      <!-- Sen,cos y tan--> -->
+      <div class="trigonometria">
+
+        <ion-button
+          class="boton trig"
+          (click)="trigonometria('sin')">
+          SIN
+        </ion-button>
+
+        <ion-button
+          class="boton trig"
+          (click)="trigonometria('cos')">
+          COS
+        </ion-button>
+
+        <ion-button
+          class="boton trig"
+          (click)="trigonometria('tan')">
+          TAN
+        </ion-button>
+
+      </div>
+
+      <!-- Teclado -->
+      <div class="teclado">
+
+        <!-- Fila 1 -->
+        <ion-button
+          class="boton operador"
+          (click)="operacion('÷')">
+          ÷
+        </ion-button>
+
+        <ion-button
+          class="boton operador"
+          (click)="operacion('×')">
+          ×
+        </ion-button>
+
+        <ion-button
+          class="boton operador"
+          (click)="operacion('-')">
+          −
+        </ion-button>
+
+        <ion-button
+          class="boton operador"
+          (click)="operacion('+')">
+          +
+        </ion-button>
+
+        <!-- Fila 2 -->
+        <ion-button class="boton numero" (click)="numero('7')">7</ion-button>
+        <ion-button class="boton numero" (click)="numero('8')">8</ion-button>
+        <ion-button class="boton numero" (click)="numero('9')">9</ion-button>
+
+        <ion-button
+          class="boton igual"
+          (click)="resultado()">
+          =
+        </ion-button>
+
+        <!-- Fila 3 -->
+        <ion-button class="boton numero" (click)="numero('4')">4</ion-button>
+        <ion-button class="boton numero" (click)="numero('5')">5</ion-button>
+        <ion-button class="boton numero" (click)="numero('6')">6</ion-button>
+
+        <!-- Fila 4 -->
+        <ion-button class="boton numero" (click)="numero('1')">1</ion-button>
+        <ion-button class="boton numero" (click)="numero('2')">2</ion-button>
+        <ion-button class="boton numero" (click)="numero('3')">3</ion-button>
+
+        <!-- Fila 5 -->
+        <ion-button
+          class="boton numero cero"
+          (click)="numero('0')">
+          0
+        </ion-button>
+
+        <ion-button
+          class="boton numero"
+          (click)="decimal()">
+          .
+        </ion-button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</ion-content>
